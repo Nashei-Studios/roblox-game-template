@@ -28,7 +28,7 @@ jobs:
       HAS_PAT: ${{ secrets.TEMPLATE_SYNC_TOKEN != '' }}
       TEMPLATE_REF: ${{ inputs.ref }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: develop
           fetch-depth: 1
